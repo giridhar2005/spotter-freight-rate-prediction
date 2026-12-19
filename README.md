@@ -66,11 +66,29 @@ python score.py --predictions outputs/validation_predictions.csv --december-pred
 bash scripts/submission_preflight.sh
 ```
 
-The frozen final fit uses all 48,000 January–October labels. Same-day medians come from the complete unlabeled 12,000-row validation batch; the seven-day feature uses only earlier dates. This retrospective contract is not a live quote-time guarantee. Tests and inference need the local shipment files; preflight also verifies every original file listed in [`supplied-files.sha256`](supplied-files.sha256). None of the shipment tables or the official assessment PDF are committed.
+The frozen final fit uses all 48,000 January–October labels. Same-day medians come from the complete unlabeled 12,000-row validation batch; the seven-day feature uses only earlier dates. This retrospective contract is not a live quote-time guarantee. Full preflight and assessment inference need the local shipment files; preflight also verifies every original file listed in [`supplied-files.sha256`](supplied-files.sha256). None of the shipment tables or the official assessment PDF are committed.
 
 **Artifacts:** [Technical report](reports/spotter_freight_rate_report.pdf) · [December chart](scorer_results/candidate_december.png) · [Validation predictions](outputs/validation_predictions.csv) · [December predictions](outputs/december_chart_inputs.csv) · [Prediction hashes](results/phase5/prediction_summary.json) · [Replay verification](results/phase7/reproduction_verification.json) · [Holdout metrics](results/phase4/holdout_metrics.csv) · [Failure register](results/phase4/failure_register.csv) · [Historical audit results](results/phase475/experimental_results.csv) · [Decision record](DECISIONS.md) · [Original assessment README, preserved byte-for-byte](assessment-original/readme.md).
 
 Production inference starts at `src.generate_predictions` and shares `src.features` and `src.models`; `src.phase4_evaluate` supplies the frozen configuration and `src.phase45_readiness` supplies inference checks. The other phase 2, 3, 4 and 4.75 entry points are research and evaluation. Tests are in `tests/`. Rebuild the report and README comparison figure with `python -W error::RuntimeWarning -m scripts.build_report`.
+
+## Explain a price
+
+The frozen blend is additive in dollars apart from its explicitly accounted-for output floor. Each fitted estimator contributes its reference intercept and standardized feature terms, grouped as distance/equipment, weight, calendar, market, and geography. A separate adjustment accounts for the positive-price floor on each component; all terms reconcile with the weighted prediction. Interactions belong to the group of their contextual feature, and the reference is the prediction at the fit-time mean of the engineered design—not a fixed trucking cost. These are model associations, not causal effects.
+
+With the local assessment files and environment already set up:
+
+```sh
+python -m src.explain TE-000001
+```
+
+The command uses the full unlabeled market context, refits the frozen configuration, and checks the explained rate against the submitted CSV. It does not modify submission files. [Explanation source](src/explain.py)
+
+[Public verification workflow](.github/workflows/verification.yml) runs lint, formatting, synthetic frozen-model fit/prediction and explanation checks, and verifies both submission CSVs with the original scorer's validators and recorded hashes. No private shipment data or credentials are needed. Run the same public tests locally with:
+
+```sh
+python -m unittest discover -s tests -p 'test_explain*.py' -v
+```
 
 ## Limitations
 
