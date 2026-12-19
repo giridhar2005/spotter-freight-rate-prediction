@@ -52,7 +52,7 @@ def grouped_terms(pipeline: Pipeline, design: pd.DataFrame) -> pd.DataFrame:
     if not isinstance(scaler, StandardScaler) or not isinstance(
         regressor, (LinearRegression, HuberRegressor)
     ):
-        raise ValueError("Only StandardScaler followed by OLS or Huber is supported.")
+        raise TypeError("Only StandardScaler followed by OLS or Huber is supported.")
     grouped_columns = [column for columns in GROUPS.values() for column in columns]
     if (
         not design.columns.is_unique
