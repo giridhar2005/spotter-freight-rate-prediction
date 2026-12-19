@@ -1,0 +1,4 @@
+period,rows,unique_directed_lanes,rows_unseen_city,rows_unseen_lane,rows_unseen_lane_known_cities,rows_unseen_lane_equipment
+Jan–Aug,38477,3999,0,0,0,0
+Sep–Oct features,9523,3337,0,21,21,577
+Nov–Dec features,12000,4214,1447,1474,27,2072

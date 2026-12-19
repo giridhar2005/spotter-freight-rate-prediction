@@ -1,0 +1,5 @@
+fold,n,split_features,tree_depth,leaves
+2025-05,4913,delivery_lon;distance_miles;flatbed,3,5
+2025-06,4783,distance_miles;midpoint_longitude;month_index;reefer,3,7
+2025-07,4912,delivery_lon;distance_miles;month_index,3,5
+2025-08,4759,delivery_lon;distance_miles;market_index_daily;midpoint_longitude;month_index,3,7

@@ -1,0 +1,53 @@
+{
+  "training_rows": 38477,
+  "holdout_rows": 9523,
+  "holdout_dates": 61,
+  "holdout_label_reads": 1,
+  "frozen_config_sha256": "f29e5e86f02bac93db1f8f1ae8fdd6c31f61c5f105899ae4ad50f5fcc674c30b",
+  "primary_predictions_sha256": "21d18a89d49f23d036c523206ff24c082fb44f52a29cf967325342acbc267772",
+  "reproduced_prediction_values": 9523,
+  "maximum_reproduced_difference": 0.0,
+  "exact_numeric_equality": true,
+  "component_floor_counts": {
+    "economic_ols_market_lag_spatial": 0,
+    "economic_huber_market_recent": 0
+  },
+  "cutpoints": {
+    "daily_market_q10": 0.907827,
+    "daily_market_q90": 1.3445390000000002,
+    "daily_market_min": 0.80003,
+    "daily_market_max": 1.400795,
+    "posted_rate_p99": 5968.611199999998,
+    "hull_vertex_cities": [
+      "Albany",
+      "Boston",
+      "Green Bay",
+      "Los Angeles",
+      "Providence",
+      "Reno",
+      "San Francisco",
+      "Tampa"
+    ],
+    "unseen_city_count": 0,
+    "unseen_directed_routes": 21
+  },
+  "market_removal": {
+    "status": "rejected",
+    "reason": "Supply observed same-day market context for a market model."
+  },
+  "market_availability": {
+    "final_feature_rows": 12000,
+    "final_dates": 61,
+    "dates_with_observed_market": 61,
+    "chart_dates": 31,
+    "chart_dates_with_observed_market": 31,
+    "minimum_chart_daily_observations": 159,
+    "distinct_required_chart_lag_dates": 37,
+    "required_chart_lag_dates_covered": 37,
+    "assignment": "PDF permits feature engineering and requires every supplied validation load; no explicit market release timing or same-day aggregation permission is stated. README requires the fixed December inputs, which lack market values.",
+    "retrospective_batch": "Conditional: observed same-day unlabeled batch medians and previously observed dates are available in the provided dataset.",
+    "prospective": "Invalid as a fully informed deployment if same-day observations are not available when pricing. Strict chart-only inputs without supplied context cannot run the frozen market model."
+  },
+  "primary_metrics_reused": true,
+  "no_final_predictions_generated": true
+}

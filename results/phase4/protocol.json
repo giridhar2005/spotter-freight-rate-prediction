@@ -1,0 +1,78 @@
+{
+  "frozen_sha256": "f29e5e86f02bac93db1f8f1ae8fdd6c31f61c5f105899ae4ad50f5fcc674c30b",
+  "committed_selection": "74dca3c",
+  "feature_code_sha256": "7a6eb02959cc307152702f63f592e2bb949598b4b076829b73e2a933e6f0de47",
+  "model_code_sha256": "c11d80e8e8d3ba2a984e928122e51eaa2707cc6a6d26f1041f5812e8894ffbbc",
+  "evaluation_code_sha256": "805fe37f8f21a0b7e1e69ecaacaa49269b8edd75fa95f6edc20d45d9b3040637",
+  "train_period": [
+    "2025-01-01",
+    "2025-08-31"
+  ],
+  "train_rows": 38477,
+  "holdout_period": [
+    "2025-09-01",
+    "2025-10-31"
+  ],
+  "holdout_rows": 9523,
+  "comparison": [
+    "economic_blend",
+    "economic_ols_market_lag_spatial",
+    "economic_huber_market_recent",
+    "median_rpm",
+    "economic_ols_market"
+  ],
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "MAPE",
+    "sMAPE",
+    "median absolute error",
+    "signed bias",
+    "P90/P95 absolute error",
+    "typical-load MAE/RMSE",
+    "tail error contributions"
+  ],
+  "typical_rpm": [
+    0.5,
+    5
+  ],
+  "bootstrap": {
+    "seed": 42,
+    "replicates": 5000,
+    "circular_calendar_day_blocks": [
+      7,
+      14
+    ],
+    "interval": "paired percentile 95%"
+  },
+  "groups": {
+    "market": "training daily median 10th/90th percentile; \u00b10.10 daily change",
+    "routes": "directed, reverse and equipment-route membership from Jan\u2013Aug",
+    "coordinates": "training unique-city hull vertices, interior/outside; supplied distance / haversine >2",
+    "distance_miles": [
+      "<150",
+      "150\u2013299",
+      "300\u2013599",
+      "600\u2013999",
+      "1000\u20131499",
+      "1500\u20132199",
+      "2200+"
+    ],
+    "exceptional": "RPM <0.5/>5; training posted-rate P99"
+  },
+  "scenarios": {
+    "weekly_missing": "mask all same-day observations on Mondays",
+    "delayed_one_day": "at each date only earlier observed days and current-day missing placeholders",
+    "sparse": "first 1 or 5 nonmissing observations per date sorted by ID",
+    "shock": "\u00b10.20 index units on Sep 15\u201321; include following seven-day lag window",
+    "all_missing": "mask all holdout market observations; use existing training fallback",
+    "removed": "omit market column and context; require explicit failure",
+    "batch": "fixed full observed context versus implicit subset context; 17, 1000, and singleton sample"
+  },
+  "preflight": {
+    "holdout_labels_read": false,
+    "component_values_compared": 38734,
+    "maximum_development_prediction_difference": 0.0,
+    "input_validation": "malformed-input guards only; valid selection-fold predictions rechecked"
+  }
+}

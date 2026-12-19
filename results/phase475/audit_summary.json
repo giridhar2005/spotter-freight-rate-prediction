@@ -1,0 +1,204 @@
+{
+  "development_rows": 38477,
+  "target_dates_end": "2025-08-31",
+  "seed": 42,
+  "frozen_configuration_sha256": "f29e5e86f02bac93db1f8f1ae8fdd6c31f61c5f105899ae4ad50f5fcc674c30b",
+  "method": {
+    "historical_windows": [
+      "fit through 2025-04-30; predict 2025-05-01 through 2025-06-30",
+      "fit through 2025-06-30; predict 2025-07-01 through 2025-08-31"
+    ],
+    "exceptional_event": "posted_rate/distance > 5 or < 0.5 RPM",
+    "classifier": "HistGradientBoostingClassifier, max_iter=100, max_leaf_nodes=7, min_samples_leaf=100, learning_rate=0.08, L2=1, early_stopping=False, seed=42",
+    "classifier_features": [
+      "distance_kmi",
+      "flatbed",
+      "reefer",
+      "weight_10klb",
+      "weight_missing",
+      "weight_negative",
+      "market_daily",
+      "pickup_lat",
+      "pickup_lon",
+      "delivery_lat",
+      "delivery_lon",
+      "weekday",
+      "time_months"
+    ],
+    "average_precision_intervals": "1,000 paired class-stratified bootstrap replicates, seed 42",
+    "distance_baseline": "log-distance logistic regression, chronological folds",
+    "joint_city_bootstrap": "paired circular 7-day date blocks, 2,000 replicates, fixed eight-city stress set",
+    "comparable_match": "same equipment; endpoint <=200mi each; distance <=max(100mi,20%); abs weight <=max(10k lb,25%); daily market <=0.10; date <=30d; ordinary peer RPM 0.5-5",
+    "same_day_market": "full unlabeled evaluation-window date median, fixed immutable context"
+  },
+  "rolling_windows": {
+    "through_apr_predict_may_jun": {
+      "train_rows": 19110,
+      "evaluation_rows": 9696
+    },
+    "through_jun_predict_jul_aug": {
+      "train_rows": 28806,
+      "evaluation_rows": 9671
+    }
+  },
+  "shadow": {
+    "shadow_rows": 19367,
+    "all_window_rows": 19367,
+    "max_abs_prediction_difference": 0.0,
+    "route_analogue_counts": [
+      {
+        "window": "through_apr_predict_may_jun",
+        "group": "route_like",
+        "rows": 9
+      },
+      {
+        "window": "through_apr_predict_may_jun",
+        "group": "exact_directed_lane",
+        "rows": 3
+      },
+      {
+        "window": "through_jun_predict_jul_aug",
+        "group": "route_like",
+        "rows": 8
+      },
+      {
+        "window": "through_jun_predict_jul_aug",
+        "group": "exact_directed_lane",
+        "rows": 6
+      }
+    ]
+  },
+  "future_information": {
+    "future_perturb_max_delta": 1.8189894035458565e-12,
+    "future_removal_max_delta": 1.8189894035458565e-12,
+    "row_order_max_delta": 9.094947017729282e-13,
+    "137_row_chunk_max_delta": 9.094947017729282e-13
+  },
+  "joint_city_temporal": {
+    "held_cities": [
+      "Bakersfield",
+      "Hartford",
+      "Memphis",
+      "New York",
+      "San Antonio",
+      "Toledo",
+      "Tulsa",
+      "Washington"
+    ],
+    "windows": [
+      {
+        "window": "through_apr_predict_may_jun",
+        "held_rows": 2533,
+        "ordinary_mae": 103.71691776971694,
+        "joint_mae": 105.25488912262483,
+        "mae_deterioration": 1.5379713529078884,
+        "paired_7day_block_ci_low": 0.7360045407008126,
+        "paired_7day_block_ci_high": 2.2742536221183385,
+        "city_count": 8
+      },
+      {
+        "window": "through_jun_predict_jul_aug",
+        "held_rows": 2524,
+        "ordinary_mae": 89.47708128142364,
+        "joint_mae": 89.54920112874294,
+        "mae_deterioration": 0.07211984731929988,
+        "paired_7day_block_ci_low": -0.45614184239591193,
+        "paired_7day_block_ci_high": 0.5886769621040413,
+        "city_count": 8
+      }
+    ]
+  },
+  "exceptional_classifier": [
+    {
+      "month": "2025-05",
+      "n": 4913,
+      "events": 39,
+      "prevalence": 0.007938123346224303,
+      "average_precision": 0.006822109900115253,
+      "distance_only_ap": 0.007584011692828652,
+      "prevalence_baseline_ap": 0.007938123346224303,
+      "ap_delta_vs_prevalence_ci": [
+        -0.002033004351326544,
+        0.001048252115364065
+      ],
+      "ap_delta_vs_distance_ci": [
+        -0.003608544995608207,
+        0.0009738591805451014
+      ]
+    },
+    {
+      "month": "2025-06",
+      "n": 4783,
+      "events": 46,
+      "prevalence": 0.009617394940413967,
+      "average_precision": 0.009931393902361096,
+      "distance_only_ap": 0.01221682024051258,
+      "prevalence_baseline_ap": 0.009617394940413967,
+      "ap_delta_vs_prevalence_ci": [
+        -0.00213979599495824,
+        0.015544616195029204
+      ],
+      "ap_delta_vs_distance_ci": [
+        -0.03275950165849981,
+        0.013800401924786765
+      ]
+    },
+    {
+      "month": "2025-07",
+      "n": 4912,
+      "events": 46,
+      "prevalence": 0.009364820846905538,
+      "average_precision": 0.00870688893861773,
+      "distance_only_ap": 0.008476062236128071,
+      "prevalence_baseline_ap": 0.009364820846905538,
+      "ap_delta_vs_prevalence_ci": [
+        -0.0016170432362101759,
+        0.0013564360007309781
+      ],
+      "ap_delta_vs_distance_ci": [
+        -0.003322095594262495,
+        0.0027508424638581124
+      ]
+    },
+    {
+      "month": "2025-08",
+      "n": 4759,
+      "events": 43,
+      "prevalence": 0.00903551166211389,
+      "average_precision": 0.012273638978883242,
+      "distance_only_ap": 0.012222021014810973,
+      "prevalence_baseline_ap": 0.00903551166211389,
+      "ap_delta_vs_prevalence_ci": [
+        0.0005420325493696051,
+        0.012492981222153947
+      ],
+      "ap_delta_vs_distance_ci": [
+        -0.013112729726429366,
+        0.010673847320492749
+      ]
+    }
+  ],
+  "matched_dispersion": [
+    {
+      "event_type": "high_gt_5_rpm",
+      "event_count": 250,
+      "events_with_3plus_comparables": 163,
+      "median_comparable_count": 4.0,
+      "median_comparable_RPM_scaled_MAD": 0.055002631034679506,
+      "median_event_to_peer_RPM": 3.437147322234941,
+      "matching_rule": "same equipment; endpoint <=200mi each; distance <=max(100mi,20%); abs weight <=max(10k lb,25%); daily market <=0.10; date <=30d; ordinary peer RPM 0.5-5"
+    },
+    {
+      "event_type": "low_lt_0p5_rpm",
+      "event_count": 80,
+      "events_with_3plus_comparables": 48,
+      "median_comparable_count": 3.0,
+      "median_comparable_RPM_scaled_MAD": 0.051067981022626927,
+      "median_event_to_peer_RPM": 0.21002408439320708,
+      "matching_rule": "same equipment; endpoint <=200mi each; distance <=max(100mi,20%); abs weight <=max(10k lb,25%); daily market <=0.10; date <=30d; ordinary peer RPM 0.5-5"
+    }
+  ],
+  "holdout_accessed": false,
+  "final_predictions_generated": false,
+  "warning": "All historical windows were previously used during development; findings are not independent holdout evidence."
+}

@@ -1,0 +1,17 @@
+feature,folds_with_split
+distance_miles,4
+delivery_lon,3
+month_index,3
+midpoint_longitude,2
+flatbed,1
+market_index_daily,1
+reefer,1
+delivery_lat,0
+market_index_prior7,0
+mean_lat,0
+pickup_lat,0
+pickup_lon,0
+weekday,0
+weight_lb_abs_imputed,0
+weight_missing,0
+weight_negative,0

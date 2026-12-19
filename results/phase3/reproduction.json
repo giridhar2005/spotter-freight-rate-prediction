@@ -1,0 +1,40 @@
+{
+  "standard": {
+    "configurations_checked": 59,
+    "prediction_cells_compared": 1790870,
+    "exact_numeric_equality": true,
+    "max_absolute_prediction_difference": 0.0,
+    "metrics_and_iteration_metadata_match": true,
+    "original_runs": [
+      "core",
+      "followup",
+      "forward",
+      "physics",
+      "physical",
+      "combined",
+      "finalists"
+    ]
+  },
+  "extended_stress": {
+    "configurations_checked": 7,
+    "prediction_cells_compared": 406707,
+    "exact_numeric_equality": true,
+    "max_absolute_prediction_difference": 0.0,
+    "metrics_and_iteration_metadata_match": true,
+    "original_runs": [
+      "gate_history",
+      "finalists"
+    ]
+  },
+  "runtime": "Measured durations vary; compared deterministic predictions, metrics, split hashes, and common fit metadata.",
+  "aggregate_sha256": {
+    "comparison.csv": "3025367df69f972c959c83eb9473e916ed0ed570e6e5f5a5f55da008b4141597",
+    "configuration.json": "ae7c99e1a615d9871e38999ea4ad3ae010095e46338d056de3eccd7fc537480a",
+    "fit_details.csv": "97b13512888b39002d17b23967e101aea7518416ecdbc94710c2c9e3e7205d59",
+    "frozen_candidate.json": "f29e5e86f02bac93db1f8f1ae8fdd6c31f61c5f105899ae4ad50f5fcc674c30b",
+    "geographic_history.csv": "c8eeca11fb1334f061a38ddabaf957178afce263deed99d14646681e56357dbb",
+    "geographic_history_fit_details.csv": "1ab13cb2a3ed5b5b36679db1f6f9dffd6868f4b279f572cedbb19e6e5d2a1dd4",
+    "geographic_history_summary.csv": "b8ffd60b35b42bd1aa7014bb84e300906bba2ed231b3411a7b1e198be7106404",
+    "metrics.csv": "cc91f87e71c70f8bd570beed78b3b6d96878240ca934d869afa7d15ec8d57898"
+  }
+}

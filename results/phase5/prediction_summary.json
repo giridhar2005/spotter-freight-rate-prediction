@@ -1,0 +1,65 @@
+{
+  "model": "frozen 50/50 economic blend",
+  "frozen_config_sha256": "f29e5e86f02bac93db1f8f1ae8fdd6c31f61c5f105899ae4ad50f5fcc674c30b",
+  "training_rows": 48000,
+  "training_date_range": [
+    "2025-01-01",
+    "2025-10-31"
+  ],
+  "validation_rows": 12000,
+  "validation_rate_summary": {
+    "count": 12000,
+    "min": 168.79112695113986,
+    "p01": 335.57930360967987,
+    "p25": 1272.4381973616955,
+    "median": 2028.3135167434416,
+    "p75": 3324.2369972352635,
+    "p99": 5724.084556347873,
+    "max": 6643.206679928735,
+    "mean": 2346.1059954294096,
+    "rpm_gt_5_count": 0,
+    "rpm_lt_0p5_count": 0
+  },
+  "seen_city_loads": 10553,
+  "unseen_city_loads": 1447,
+  "unseen_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "out_of_hull_endpoint_count": 195,
+  "market_context": {
+    "rows": 12000,
+    "observed_dates": 61,
+    "assumption": "complete retrospective unlabeled validation batch; same-day median and strictly prior-date lag"
+  },
+  "december_rows": 31,
+  "december_dates": [
+    "2025-12-01",
+    "2025-12-31"
+  ],
+  "december_rate_summary": {
+    "count": 31,
+    "min": 809.583120149453,
+    "p01": 809.7410939987807,
+    "p25": 812.1978955171132,
+    "median": 818.1176377012736,
+    "p75": 824.7524584643013,
+    "p99": 827.1530878510885,
+    "max": 827.1564570040194,
+    "mean": 818.2159873317999,
+    "rpm_gt_5_count": 0,
+    "rpm_lt_0p5_count": 0
+  },
+  "prediction_files": {
+    "validation_predictions.csv": "fb1bf940ce971c72bca67b1459faf291ad72e1c39ec084c1bf1d706474044a76",
+    "december_chart_inputs.csv": "ae3f0cfb415354022b6b6725e0e9352a697df0e020c0e964c8009a312a5a2666"
+  },
+  "holdout_accuracy_claimed": false,
+  "runtime_seconds": 0.8606927079963498
+}

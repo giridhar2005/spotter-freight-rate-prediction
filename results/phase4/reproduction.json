@@ -1,0 +1,20 @@
+{
+  "holdout_label_reads": 1,
+  "holdout_rows": 9523,
+  "primary_predictions_sha256": "21d18a89d49f23d036c523206ff24c082fb44f52a29cf967325342acbc267772",
+  "independent_replay": "src.phase4_forensics rerun; all listed evidence files byte-identical",
+  "files": {
+    "batch_consistency.csv": "f0e5aa498c73cf81cf8d85878eaa858caebdab0a7decab5e0e3730bbf46ca36f",
+    "bootstrap.csv": "06fe695faf5c7cf598e42aeea3216fe503462b5d0fcb2cab102b28cc6700511b",
+    "daily_error.csv": "ee35f965dffe3037c682b077620259019f5ad70c3e76e302d113fb76ace7f4bc",
+    "distance_typical_rpm_error.csv": "6cbf56923b9c8a825ae8b3e7bb06ac203d05585d8e98c03ea82ad60fef0cdf93",
+    "failure_register.csv": "46eed0f1985531ebecaa6eceeaa1ce9d6ec21477e03a51d6e1866a54487a3057",
+    "forensic_verification.json": "294e327a2c6ccc885e507e3869f14d3ca04a34075a34aeaa16e6fa1e84df86cd",
+    "holdout_metrics.csv": "1c9275d11b218858b88caf395073b28f59ff44421c08197e938a18d90f60d26d",
+    "market_scenarios.csv": "88ae8bdf2eebd2b579ed22aa3c508c2264b513ec7c9eb941f3a3b5bf495d6894",
+    "matched_typical_segments.csv": "2c6672b7b7738341f54704141602eddf6aad6f5bb08e538b31ec8d47bd3e1272",
+    "protocol.json": "71a6192979c27e9d195cebca25ca723216dc3530ba7a7ecfa3ab84feb30b6c54",
+    "segments.csv": "2266a36732ecc48bf4c24f2a02ca747253667b2162f1953d210a74c3d06a44cc",
+    "verification.json": "e90c941e10c622455e99b3664a483bc12dbbc5b1b49d7e25234ddee5d5006454"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "primary_prediction_hash_verified": "21d18a89d49f23d036c523206ff24c082fb44f52a29cf967325342acbc267772",
+  "independently_recomputed_model_metrics": 5,
+  "bootstrap_reproduced": true,
+  "segment_metrics_reproduced": true,
+  "typical_under_rows": 8468,
+  "typical_days_negative_mean_bias": 61,
+  "days_negative_mean_bias": 61,
+  "long_distance_rows_ge1500": 2701,
+  "long_distance_mae": 248.17889141994328,
+  "long_distance_bias": -207.2615828256495,
+  "long_distance_abs_error_share_pct": 50.39010785491456,
+  "long_distance_sse_share_pct": 64.51288763912858,
+  "typical_daily_market_vs_signed_rpm_pearson": 0.31790271843814283,
+  "chart_prior_dates_feature_only_verified": 37,
+  "scenario_mae_deltas_recalculated": 13,
+  "label_source": "cached once-only holdout and reference predictions; no second target read or model evaluation"
+}

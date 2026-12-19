@@ -1,0 +1,3 @@
+event_type,event_count,events_with_3plus_comparables,median_comparable_count,median_comparable_RPM_scaled_MAD,median_event_to_peer_RPM,matching_rule
+high_gt_5_rpm,250,163,4.0,0.055002631034679506,3.437147322234941,"same equipment; endpoint <=200mi each; distance <=max(100mi,20%); abs weight <=max(10k lb,25%); daily market <=0.10; date <=30d; ordinary peer RPM 0.5-5"
+low_lt_0p5_rpm,80,48,3.0,0.051067981022626927,0.21002408439320708,"same equipment; endpoint <=200mi each; distance <=max(100mi,20%); abs weight <=max(10k lb,25%); daily market <=0.10; date <=30d; ordinary peer RPM 0.5-5"

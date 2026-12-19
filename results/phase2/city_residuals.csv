@@ -1,0 +1,257 @@
+side,city,half,rows,median_residual_rpm
+pickup,Albany,Jul–Aug,160,-0.013307568212604207
+pickup,Albany,May–Jun,164,-0.052116064672482226
+pickup,Albuquerque,Jul–Aug,108,0.05206514877432959
+pickup,Albuquerque,May–Jun,127,0.04244817049637142
+pickup,Amarillo,Jul–Aug,152,0.11288022455054943
+pickup,Amarillo,May–Jun,191,0.08159983402171134
+pickup,Atlanta,Jul–Aug,210,0.0280738718722802
+pickup,Atlanta,May–Jun,201,0.007042062116247861
+pickup,Austin,Jul–Aug,81,0.0887017332429199
+pickup,Austin,May–Jun,81,0.09478084764151135
+pickup,Bakersfield,Jul–Aug,245,0.02338111488776881
+pickup,Bakersfield,May–Jun,225,0.012008939451976473
+pickup,Baltimore,Jul–Aug,94,-0.004536167974569084
+pickup,Baltimore,May–Jun,112,-0.025321306068461606
+pickup,Baton Rouge,Jul–Aug,203,0.10015373470496096
+pickup,Baton Rouge,May–Jun,236,0.08811211606658503
+pickup,Birmingham,Jul–Aug,67,0.04408510981880097
+pickup,Birmingham,May–Jun,76,0.03406385277761263
+pickup,Boston,Jul–Aug,96,0.010395484907647846
+pickup,Boston,May–Jun,129,-0.001223971064536709
+pickup,Buffalo,Jul–Aug,147,-0.011649957691124743
+pickup,Buffalo,May–Jun,148,-0.045851890069974935
+pickup,Charleston,Jul–Aug,157,0.04657140398212004
+pickup,Charleston,May–Jun,175,0.025183783513165303
+pickup,Chattanooga,Jul–Aug,164,0.02646955322420729
+pickup,Chattanooga,May–Jun,165,0.015799602210472937
+pickup,Cincinnati,Jul–Aug,230,0.01425939864679034
+pickup,Cincinnati,May–Jun,198,-0.002587385673052815
+pickup,Columbia,Jul–Aug,207,0.023950855085846896
+pickup,Columbia,May–Jun,210,0.012495658205954135
+pickup,Corpus Christi,Jul–Aug,108,0.08552771731649614
+pickup,Corpus Christi,May–Jun,116,0.07427302909418457
+pickup,Dallas,Jul–Aug,42,0.10385196368644284
+pickup,Dallas,May–Jun,62,0.10845376836886025
+pickup,Dayton,Jul–Aug,119,-0.00035559779343622555
+pickup,Dayton,May–Jun,111,-0.03708505369303173
+pickup,Detroit,Jul–Aug,74,-0.011070124277659696
+pickup,Detroit,May–Jun,74,-0.05158229810170716
+pickup,El Paso,Jul–Aug,147,0.054540223302503764
+pickup,El Paso,May–Jun,154,0.05144213102903837
+pickup,Fort Wayne,Jul–Aug,245,-0.01744586619015452
+pickup,Fort Wayne,May–Jun,216,-0.01989054722386073
+pickup,Fresno,Jul–Aug,168,0.02529710491442093
+pickup,Fresno,May–Jun,177,0.009671819427632873
+pickup,Grand Rapids,Jul–Aug,163,-0.021296226044135773
+pickup,Grand Rapids,May–Jun,159,-0.019113896447175746
+pickup,Green Bay,Jul–Aug,127,0.00988305150264638
+pickup,Green Bay,May–Jun,127,-0.015118187211977921
+pickup,Greensboro,Jul–Aug,165,-0.0017363736770824366
+pickup,Greensboro,May–Jun,169,-0.009392050064777027
+pickup,Harrisburg,Jul–Aug,128,-0.01806000172979335
+pickup,Harrisburg,May–Jun,112,-0.005202239264219292
+pickup,Hartford,Jul–Aug,220,0.017682345730818665
+pickup,Hartford,May–Jun,236,-0.009772310461538758
+pickup,Houston,Jul–Aug,154,0.10043173613209705
+pickup,Houston,May–Jun,139,0.08389927754859094
+pickup,Indianapolis,Jul–Aug,107,0.02091537625021037
+pickup,Indianapolis,May–Jun,112,-0.005802886973539459
+pickup,Jacksonville,Jul–Aug,136,0.042055651841835115
+pickup,Jacksonville,May–Jun,123,0.04448362902965338
+pickup,Kansas City,Jul–Aug,227,0.026746726921479634
+pickup,Kansas City,May–Jun,191,0.026914547232579012
+pickup,Las Vegas,Jul–Aug,66,0.030773596559383245
+pickup,Las Vegas,May–Jun,42,-0.02481791272113728
+pickup,Lexington,Jul–Aug,258,0.016613217685497124
+pickup,Lexington,May–Jun,251,0.00019518766636027014
+pickup,Little Rock,Jul–Aug,94,0.06269981312822366
+pickup,Little Rock,May–Jun,87,0.049378549147330406
+pickup,Los Angeles,Jul–Aug,169,0.022755023655332992
+pickup,Los Angeles,May–Jun,201,0.006204937159585035
+pickup,Louisville,Jul–Aug,66,0.06334484150266848
+pickup,Louisville,May–Jun,66,0.004493905343888866
+pickup,Lubbock,Jul–Aug,173,0.09661729900047794
+pickup,Lubbock,May–Jun,174,0.08569845546837504
+pickup,Madison,Jul–Aug,102,0.015055009691729094
+pickup,Madison,May–Jun,107,-0.006505261976986768
+pickup,Memphis,Jul–Aug,178,0.04546293795295941
+pickup,Memphis,May–Jun,177,0.02577604419231665
+pickup,Milwaukee,Jul–Aug,173,0.02542189942448991
+pickup,Milwaukee,May–Jun,194,0.007045119336635594
+pickup,Mobile,Jul–Aug,220,0.0580095640923763
+pickup,Mobile,May–Jun,209,0.05189021292602349
+pickup,Montgomery,Jul–Aug,191,0.05258558169386228
+pickup,Montgomery,May–Jun,163,0.04570060486222433
+pickup,Nashville,Jul–Aug,274,0.028528564499400562
+pickup,Nashville,May–Jun,217,0.007809648495703569
+pickup,New Orleans,Jul–Aug,80,0.08388373776029653
+pickup,New Orleans,May–Jun,91,0.07375177107610772
+pickup,New York,Jul–Aug,181,0.004664505340333623
+pickup,New York,May–Jun,170,-0.01662657825283518
+pickup,Oklahoma City,Jul–Aug,253,0.10438690630007723
+pickup,Oklahoma City,May–Jun,261,0.0869693036953047
+pickup,Philadelphia,Jul–Aug,187,0.0017565246382113561
+pickup,Philadelphia,May–Jun,180,-0.017723790326307762
+pickup,Phoenix,Jul–Aug,225,0.016648339225823067
+pickup,Phoenix,May–Jun,219,0.015009815194859447
+pickup,Providence,Jul–Aug,98,0.028094632575983478
+pickup,Providence,May–Jun,83,0.02664187821522174
+pickup,Raleigh,Jul–Aug,133,0.02115161505161815
+pickup,Raleigh,May–Jun,116,-0.011403180706944512
+pickup,Reno,Jul–Aug,130,-0.009876241698679426
+pickup,Reno,May–Jun,132,-0.037391477532018005
+pickup,Richmond,Jul–Aug,223,0.013416825655060482
+pickup,Richmond,May–Jun,215,-0.005941133475871708
+pickup,Salt Lake City,Jul–Aug,84,0.039916550348677464
+pickup,Salt Lake City,May–Jun,78,0.013615587671014177
+pickup,San Antonio,Jul–Aug,201,0.10966989861193549
+pickup,San Antonio,May–Jun,200,0.08500312703760987
+pickup,San Francisco,Jul–Aug,82,0.024708807097328086
+pickup,San Francisco,May–Jun,104,0.013525341833903637
+pickup,Savannah,Jul–Aug,103,0.013373028701726289
+pickup,Savannah,May–Jun,106,0.01488853538135898
+pickup,Shreveport,Jul–Aug,197,0.08400121048664386
+pickup,Shreveport,May–Jun,237,0.06612184688955858
+pickup,St. Louis,Jul–Aug,65,0.03666719938681002
+pickup,St. Louis,May–Jun,65,0.01605562306781705
+pickup,Syracuse,Jul–Aug,184,-0.026195974038517728
+pickup,Syracuse,May–Jun,184,-0.04920391487491564
+pickup,Tampa,Jul–Aug,102,0.07021045507652324
+pickup,Tampa,May–Jun,114,0.044289722658541975
+pickup,Toledo,Jul–Aug,154,-0.019186372563898435
+pickup,Toledo,May–Jun,134,-0.02483504869487729
+pickup,Tucson,Jul–Aug,188,0.031063007485598516
+pickup,Tucson,May–Jun,197,0.018410892792328354
+pickup,Tulsa,Jul–Aug,122,0.10458868684521638
+pickup,Tulsa,May–Jun,124,0.08732693825714037
+pickup,Washington,Jul–Aug,64,-0.011489049096522583
+pickup,Washington,May–Jun,82,-0.0218073256582191
+delivery,Albany,Jul–Aug,149,-0.01954643071198469
+delivery,Albany,May–Jun,157,-0.04335550344770296
+delivery,Albuquerque,Jul–Aug,114,0.05131277393366973
+delivery,Albuquerque,May–Jun,125,0.03737205862194296
+delivery,Amarillo,Jul–Aug,196,0.10101955261483672
+delivery,Amarillo,May–Jun,165,0.0759389460314222
+delivery,Atlanta,Jul–Aug,228,0.01829208436074972
+delivery,Atlanta,May–Jun,202,0.02679043425026245
+delivery,Austin,Jul–Aug,77,0.10677778967656414
+delivery,Austin,May–Jun,86,0.10089688050355103
+delivery,Bakersfield,Jul–Aug,223,0.027678369236210133
+delivery,Bakersfield,May–Jun,234,0.010983765939209147
+delivery,Baltimore,Jul–Aug,97,0.012130131531977756
+delivery,Baltimore,May–Jun,102,0.009837586629884886
+delivery,Baton Rouge,Jul–Aug,233,0.08482188856323893
+delivery,Baton Rouge,May–Jun,241,0.08088083450337806
+delivery,Birmingham,Jul–Aug,62,0.03756948474530648
+delivery,Birmingham,May–Jun,66,0.020669574671546308
+delivery,Boston,Jul–Aug,124,0.014944076567077825
+delivery,Boston,May–Jun,122,-0.007754873812329937
+delivery,Buffalo,Jul–Aug,126,-0.02937677141126705
+delivery,Buffalo,May–Jun,151,-0.05819140830704838
+delivery,Charleston,Jul–Aug,181,0.022255485432402917
+delivery,Charleston,May–Jun,166,0.008309051450027631
+delivery,Chattanooga,Jul–Aug,143,0.03803902080041053
+delivery,Chattanooga,May–Jun,137,0.017460155609500254
+delivery,Cincinnati,Jul–Aug,230,0.023957149008081383
+delivery,Cincinnati,May–Jun,226,-0.014555950100496793
+delivery,Columbia,Jul–Aug,223,0.03535435218732658
+delivery,Columbia,May–Jun,227,0.00714490637471005
+delivery,Corpus Christi,Jul–Aug,109,0.09158150388185556
+delivery,Corpus Christi,May–Jun,119,0.076799085068558
+delivery,Dallas,Jul–Aug,58,0.09187598683110915
+delivery,Dallas,May–Jun,53,0.06191581710706049
+delivery,Dayton,Jul–Aug,147,-0.008939757147978364
+delivery,Dayton,May–Jun,119,-0.00028526823922738
+delivery,Detroit,Jul–Aug,56,-0.018549200836945445
+delivery,Detroit,May–Jun,67,-0.02534493629512137
+delivery,El Paso,Jul–Aug,173,0.06164760459121817
+delivery,El Paso,May–Jun,145,0.043915587046105695
+delivery,Fort Wayne,Jul–Aug,228,-0.0042573881451032835
+delivery,Fort Wayne,May–Jun,231,-0.038551066749972836
+delivery,Fresno,Jul–Aug,165,0.027703592974436832
+delivery,Fresno,May–Jun,153,0.014904539104366513
+delivery,Grand Rapids,Jul–Aug,180,-0.009524015127602106
+delivery,Grand Rapids,May–Jun,193,-0.02766883576106709
+delivery,Green Bay,Jul–Aug,137,-0.003123047650324387
+delivery,Green Bay,May–Jun,128,-0.024328091463976492
+delivery,Greensboro,Jul–Aug,161,0.02384346613252317
+delivery,Greensboro,May–Jun,163,-0.003832797286889283
+delivery,Harrisburg,Jul–Aug,108,-0.013727297788641455
+delivery,Harrisburg,May–Jun,100,-0.026197931759035918
+delivery,Hartford,Jul–Aug,238,0.005646665903576942
+delivery,Hartford,May–Jun,210,-0.008653024985153562
+delivery,Houston,Jul–Aug,131,0.10719556648177346
+delivery,Houston,May–Jun,167,0.08131956159735175
+delivery,Indianapolis,Jul–Aug,121,0.036198258324962804
+delivery,Indianapolis,May–Jun,106,-0.018968428647573705
+delivery,Jacksonville,Jul–Aug,152,0.048780287991603596
+delivery,Jacksonville,May–Jun,155,0.012934534802985299
+delivery,Kansas City,Jul–Aug,193,0.04142147045565019
+delivery,Kansas City,May–Jun,197,0.03637418738647714
+delivery,Las Vegas,Jul–Aug,63,0.02976189907719938
+delivery,Las Vegas,May–Jun,55,0.007524845583091542
+delivery,Lexington,Jul–Aug,232,0.012800787663538225
+delivery,Lexington,May–Jun,230,0.005070602972588368
+delivery,Little Rock,Jul–Aug,91,0.07962354286520314
+delivery,Little Rock,May–Jun,100,0.04480039766193973
+delivery,Los Angeles,Jul–Aug,195,0.020491120512060177
+delivery,Los Angeles,May–Jun,217,-0.0030232583812174175
+delivery,Louisville,Jul–Aug,67,0.01220550430268687
+delivery,Louisville,May–Jun,77,0.016142476204692537
+delivery,Lubbock,Jul–Aug,160,0.09645392740562876
+delivery,Lubbock,May–Jun,154,0.09076769127020765
+delivery,Madison,Jul–Aug,94,0.005696012931470072
+delivery,Madison,May–Jun,93,0.007906375497972726
+delivery,Memphis,Jul–Aug,193,0.04661629452626865
+delivery,Memphis,May–Jun,174,0.01948712721974763
+delivery,Milwaukee,Jul–Aug,172,0.020038519675223788
+delivery,Milwaukee,May–Jun,190,0.013640698171537187
+delivery,Mobile,Jul–Aug,226,0.06049767548413898
+delivery,Mobile,May–Jun,211,0.0477765624949637
+delivery,Montgomery,Jul–Aug,176,0.053290131626502354
+delivery,Montgomery,May–Jun,177,0.02964687433593623
+delivery,Nashville,Jul–Aug,228,0.0420707541124689
+delivery,Nashville,May–Jun,213,0.028138633835201366
+delivery,New Orleans,Jul–Aug,68,0.08554150740211323
+delivery,New Orleans,May–Jun,71,0.068691463736474
+delivery,New York,Jul–Aug,171,0.006835332759226943
+delivery,New York,May–Jun,170,-0.019958880279662073
+delivery,Oklahoma City,Jul–Aug,240,0.10537554144438367
+delivery,Oklahoma City,May–Jun,234,0.10322900969781101
+delivery,Philadelphia,Jul–Aug,207,-0.004833404274562964
+delivery,Philadelphia,May–Jun,179,-0.008848619602473233
+delivery,Phoenix,Jul–Aug,212,0.014556600235978235
+delivery,Phoenix,May–Jun,224,0.007775708359073727
+delivery,Providence,Jul–Aug,77,0.04828101337349794
+delivery,Providence,May–Jun,93,0.010355466289273066
+delivery,Raleigh,Jul–Aug,118,0.014431459281283116
+delivery,Raleigh,May–Jun,136,0.009101335246583624
+delivery,Reno,Jul–Aug,127,-0.007955072054729648
+delivery,Reno,May–Jun,147,-0.017927621330855997
+delivery,Richmond,Jul–Aug,224,0.00033950918785201394
+delivery,Richmond,May–Jun,221,-0.012891212771307588
+delivery,Salt Lake City,Jul–Aug,70,0.029733120071937062
+delivery,Salt Lake City,May–Jun,79,-0.0006145388068133461
+delivery,San Antonio,Jul–Aug,192,0.10943700642935611
+delivery,San Antonio,May–Jun,196,0.07954022995811486
+delivery,San Francisco,Jul–Aug,89,0.014110083337393043
+delivery,San Francisco,May–Jun,92,0.004410089352429012
+delivery,Savannah,Jul–Aug,107,0.013776126100095916
+delivery,Savannah,May–Jun,93,0.0009423834627564363
+delivery,Shreveport,Jul–Aug,194,0.09017361591594872
+delivery,Shreveport,May–Jun,200,0.08339137430420596
+delivery,St. Louis,Jul–Aug,67,0.04331166194134441
+delivery,St. Louis,May–Jun,74,0.017507375428042954
+delivery,Syracuse,Jul–Aug,187,-0.02565149026419984
+delivery,Syracuse,May–Jun,184,-0.04787541902941779
+delivery,Tampa,Jul–Aug,109,0.06417078846598374
+delivery,Tampa,May–Jun,112,0.05701841892629149
+delivery,Toledo,Jul–Aug,135,-0.028474254262603794
+delivery,Toledo,May–Jun,152,-0.026034799044656932
+delivery,Tucson,Jul–Aug,219,0.034682892775397836
+delivery,Tucson,May–Jun,209,0.02215988808914623
+delivery,Tulsa,Jul–Aug,134,0.09152381832213564
+delivery,Tulsa,May–Jun,142,0.08510339809553746
+delivery,Washington,Jul–Aug,64,-0.001133851688704539
+delivery,Washington,May–Jun,84,-0.04403660527278244

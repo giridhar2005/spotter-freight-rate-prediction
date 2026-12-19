@@ -1,0 +1,18 @@
+{
+  "inference_rows": 12000,
+  "unseen_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "unseen_city_count": 8,
+  "loads_involving_unseen_city": 1447,
+  "outside_training_coordinate_hull_endpoints": 195,
+  "endpoint_count": 24000,
+  "policy": "allow supplied valid coordinates; flag unseen/out-of-hull locations for monitoring"
+}

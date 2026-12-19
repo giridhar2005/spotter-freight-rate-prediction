@@ -1,0 +1,5 @@
+period,subset,rows,distance_q25,distance_median,distance_q75
+Jan–Aug,known_cities,38477,552.3,954.8,1647.4
+Sep–Oct features,known_cities,9523,542.7,945.8,1635.55
+Nov–Dec features,known_cities,10553,554.6,954.1,1667.3
+Nov–Dec features,unseen_city,1447,573.0999999999999,950.7,1702.55

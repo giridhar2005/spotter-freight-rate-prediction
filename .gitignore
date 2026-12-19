@@ -1,0 +1,26 @@
+# Local assessment files and private planning materials
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/freight-rate-ml-assessment-1-.pdf
+/PLAN.md
+/CHATGPT_PROMPT.md
+/data/
+# Environment and generated files
+/.venv/
+/.cache/
+/submission-snapshot/
+/outputs/
+!/outputs/
+/outputs/*
+!/outputs/validation_predictions.csv
+!/outputs/december_chart_inputs.csv
+/scorer_results/
+!/scorer_results/
+/scorer_results/*
+!/scorer_results/candidate_december.png
+/catboost_info/
+__pycache__/
+*.py[cod]
+.DS_Store

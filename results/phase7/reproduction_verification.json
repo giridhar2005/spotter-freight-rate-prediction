@@ -1,0 +1,15 @@
+{
+  "purpose": "Deterministic reproduction check only; no model selection or tuning",
+  "command": "source phase-env.sh && python -W error::RuntimeWarning -m src.generate_predictions",
+  "runtime_seconds": 0.8858989169966662,
+  "runtime_scope": "End-to-end generator: input reads, fit, prediction, output writes; excludes environment installation and scorer",
+  "frozen_output_hashes": {
+    "validation_predictions.csv": "fb1bf940ce971c72bca67b1459faf291ad72e1c39ec084c1bf1d706474044a76",
+    "december_chart_inputs.csv": "ae3f0cfb415354022b6b6725e0e9352a697df0e020c0e964c8009a312a5a2666"
+  },
+  "replay_output_hashes": {
+    "validation_predictions.csv": "fb1bf940ce971c72bca67b1459faf291ad72e1c39ec084c1bf1d706474044a76",
+    "december_chart_inputs.csv": "ae3f0cfb415354022b6b6725e0e9352a697df0e020c0e964c8009a312a5a2666"
+  },
+  "outputs_match": true
+}

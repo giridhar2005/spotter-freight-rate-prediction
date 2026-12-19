@@ -1,0 +1,290 @@
+{
+  "train": {
+    "rows": 48000,
+    "columns": [
+      "load_id",
+      "pickup",
+      "delivery",
+      "pickup_lat",
+      "pickup_lon",
+      "delivery_lat",
+      "delivery_lon",
+      "distance",
+      "equipment",
+      "weight",
+      "date",
+      "market_index",
+      "quote_signal",
+      "posted_rate"
+    ],
+    "date_min": "2025-01-01",
+    "date_max": "2025-10-31",
+    "distinct_dates": 304,
+    "missing_dates": 0,
+    "rows_by_month": {
+      "2025-01": 4918,
+      "2025-02": 4337,
+      "2025-03": 5036,
+      "2025-04": 4819,
+      "2025-05": 4913,
+      "2025-06": 4783,
+      "2025-07": 4912,
+      "2025-08": 4759,
+      "2025-09": 4670,
+      "2025-10": 4853
+    },
+    "missing_by_column": {
+      "load_id": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "pickup_lat": 0,
+      "pickup_lon": 0,
+      "delivery_lat": 0,
+      "delivery_lon": 0,
+      "distance": 0,
+      "equipment": 0,
+      "weight": 300,
+      "date": 0,
+      "market_index": 374,
+      "quote_signal": 0,
+      "posted_rate": 0
+    },
+    "duplicate_ids": 0,
+    "duplicate_rows": 0,
+    "duplicate_feature_rows": 0,
+    "cities_union": 64,
+    "pickup_cities": 64,
+    "delivery_cities": 64,
+    "cities_with_multiple_coordinate_pairs": 0,
+    "coordinate_missing_values": {
+      "lat": 0,
+      "lon": 0
+    },
+    "coordinate_out_of_range_rows": 0,
+    "nonpositive_distance": 0,
+    "distance_min": 70.0,
+    "distance_max": 3439.8,
+    "same_city_rows": 0,
+    "distance_less_than_haversine_rows": 0,
+    "circuity_quantiles": {
+      "0.0": 1.0581004948957073,
+      "0.01": 1.1296103796487538,
+      "0.5": 1.1822423343483313,
+      "0.99": 1.4039483215564996,
+      "1.0": 9.635013510879546
+    },
+    "negative_weight_count": 292,
+    "negative_weight_min": -47500.0,
+    "negative_weight_max": -5000.0,
+    "zero_weight_count": 0,
+    "market_median": 1.0558,
+    "market_daily_std_mean": 0.024939138977890886,
+    "market_daily_std_median": 0.024849713496314235,
+    "market_days_all_missing": 0,
+    "quote_mean": 2.0624678412499997,
+    "quote_std": 0.29139139082151877,
+    "quote_distance_corr": -0.05724435172717655,
+    "equipment_counts": {
+      "Dry Van": 27202,
+      "Reefer": 12045,
+      "Flatbed": 8753
+    }
+  },
+  "validation": {
+    "rows": 12000,
+    "columns": [
+      "load_id",
+      "pickup",
+      "delivery",
+      "pickup_lat",
+      "pickup_lon",
+      "delivery_lat",
+      "delivery_lon",
+      "distance",
+      "equipment",
+      "weight",
+      "date",
+      "market_index",
+      "quote_signal"
+    ],
+    "date_min": "2025-11-01",
+    "date_max": "2025-12-31",
+    "distinct_dates": 61,
+    "missing_dates": 0,
+    "rows_by_month": {
+      "2025-11": 5836,
+      "2025-12": 6164
+    },
+    "missing_by_column": {
+      "load_id": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "pickup_lat": 0,
+      "pickup_lon": 0,
+      "delivery_lat": 0,
+      "delivery_lon": 0,
+      "distance": 0,
+      "equipment": 0,
+      "weight": 165,
+      "date": 0,
+      "market_index": 249,
+      "quote_signal": 0
+    },
+    "duplicate_ids": 0,
+    "duplicate_rows": 0,
+    "duplicate_feature_rows": 0,
+    "cities_union": 72,
+    "pickup_cities": 72,
+    "delivery_cities": 72,
+    "cities_with_multiple_coordinate_pairs": 0,
+    "coordinate_missing_values": {
+      "lat": 0,
+      "lon": 0
+    },
+    "coordinate_out_of_range_rows": 0,
+    "nonpositive_distance": 0,
+    "distance_min": 70.0,
+    "distance_max": 3325.7,
+    "same_city_rows": 0,
+    "distance_less_than_haversine_rows": 0,
+    "circuity_quantiles": {
+      "0.0": 1.0987756952893613,
+      "0.01": 1.128300388873738,
+      "0.5": 1.1822493520123345,
+      "0.99": 1.4138203363675872,
+      "1.0": 70.0
+    },
+    "negative_weight_count": 145,
+    "negative_weight_min": -47500.0,
+    "negative_weight_max": -8229.0,
+    "zero_weight_count": 0,
+    "market_median": 0.9229,
+    "market_daily_std_mean": 0.024755631217824325,
+    "market_daily_std_median": 0.024690914911009082,
+    "market_days_all_missing": 0,
+    "quote_mean": 2.0513338391666665,
+    "quote_std": 0.21980403310695487,
+    "quote_distance_corr": 0.011361609565494686,
+    "equipment_counts": {
+      "Dry Van": 6780,
+      "Reefer": 3051,
+      "Flatbed": 2169
+    }
+  },
+  "template": {
+    "rows": 12000,
+    "columns": [
+      "load_id",
+      "predicted_rate"
+    ],
+    "unique_ids": 12000,
+    "blank_predictions": 12000,
+    "first_id": "TE-000001",
+    "last_id": "TE-012000",
+    "same_id_order_as_validation": true
+  },
+  "december": {
+    "rows": 31,
+    "columns": [
+      "pickup",
+      "delivery",
+      "distance",
+      "equipment",
+      "weight",
+      "date",
+      "predicted_rate"
+    ],
+    "date_min": "2025-12-01",
+    "date_max": "2025-12-31",
+    "constant_features": {
+      "pickup": "Lexington",
+      "delivery": "Fort Wayne",
+      "distance": 360,
+      "equipment": "Dry Van",
+      "weight": 32000
+    },
+    "blank_predictions": 31,
+    "training_city_coordinates": [
+      {
+        "city": "Lexington",
+        "lat": 36.99152,
+        "lon": -84.99876
+      },
+      {
+        "city": "Fort Wayne",
+        "lat": 41.31561,
+        "lon": -85.36206
+      }
+    ],
+    "days_with_observed_validation_market_index": 31,
+    "min_observed_market_rows_per_day": 159
+  },
+  "cross_dataset": {
+    "unseen_cities": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "unseen_pickup_rows": 725,
+    "unseen_delivery_rows": 722,
+    "either_unseen_rows": 1447,
+    "both_unseen_rows": 0,
+    "cities_with_multiple_coordinate_pairs": 0,
+    "new_orleans_shreveport_haversine_miles": 7.265168847034648,
+    "new_orleans_shreveport_load_count": 12,
+    "new_orleans_shreveport_reported_distance_values": [
+      70.0
+    ]
+  },
+  "target": {
+    "posted_rate_quantiles": {
+      "0.0": 57.22,
+      "0.01": 327.16880000000003,
+      "0.5": 2030.76,
+      "0.99": 5972.834000000003,
+      "1.0": 25533.0
+    },
+    "rpm_quantiles": {
+      "0.0": 0.33370919413341743,
+      "0.01": 1.6735214945063572,
+      "0.5": 2.1453480823707856,
+      "0.99": 3.1769396299902666,
+      "1.0": 14.125293930727675
+    },
+    "rpm_gt5_count": 317,
+    "rpm_gt5_fraction": 0.006604166666666667,
+    "rpm_lt0p5_count": 103,
+    "log_rate_quantiles": {
+      "0.0": 4.0469034876219645,
+      "0.01": 5.7904762449927505,
+      "0.5": 7.616165385771524,
+      "0.99": 8.694976800344744,
+      "1.0": 10.14772701214507
+    },
+    "daily_market_mean_rpm_correlations": {
+      "rpm_mean": 0.5771144974463831,
+      "rpm_median": 0.6415143302473669,
+      "rpm_mean_le5": 0.6424925319071312,
+      "rpm_mean_0p5_to5": 0.6453110686108925,
+      "rpm_mean_1_to4": 0.6550431361230464
+    },
+    "raw_rpm_numeric_feature_correlations": {
+      "pickup_lat": -0.032631276897538405,
+      "pickup_lon": 0.05498483386697876,
+      "delivery_lat": -0.03045987893487852,
+      "delivery_lon": 0.05466723552904937,
+      "distance": -0.3346011310958749,
+      "weight": 0.07451747898247153,
+      "market_index": 0.08347811751486167,
+      "quote_signal": 0.04934221408928085,
+      "posted_rate": 0.0031469109619627557,
+      "rpm": 1.0
+    }
+  },
+  "scorer_contract_test": "passed with in-memory sentinels only; no predictions or chart written"
+}

@@ -1,0 +1,4 @@
+period,observed_rows,abs_weight_min,abs_weight_max,at_5000,at_47500
+selection,38242,5000.0,47500.0,26,946
+holdout_features,9458,5000.0,47500.0,6,258
+final_features,11835,5000.0,47500.0,7,301

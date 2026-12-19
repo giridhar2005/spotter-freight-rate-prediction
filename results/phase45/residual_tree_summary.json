@@ -1,0 +1,55 @@
+{
+  "rows": 19367,
+  "fold_counts": {
+    "2025-05": 4913,
+    "2025-07": 4912,
+    "2025-06": 4783,
+    "2025-08": 4759
+  },
+  "labels_through": "2025-08-31",
+  "features": [
+    "distance_miles",
+    "flatbed",
+    "reefer",
+    "weight_lb_abs_imputed",
+    "weight_missing",
+    "weight_negative",
+    "market_index_daily",
+    "market_index_prior7",
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "mean_lat",
+    "midpoint_longitude",
+    "weekday",
+    "month_index"
+  ],
+  "tree": {
+    "max_depth": 3,
+    "min_samples_leaf": 300,
+    "min_samples_split": 600,
+    "seed": 42,
+    "leaves": 8,
+    "depth": 3
+  },
+  "note": "Residual structure is diagnostic, fitted to OOF May-Aug observations; no residual correction, holdout data, or model reselection.",
+  "feature_only_final_geographic_support": {
+    "inference_rows": 12000,
+    "unseen_cities": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "unseen_city_count": 8,
+    "loads_involving_unseen_city": 1447,
+    "outside_training_coordinate_hull_endpoints": 195,
+    "endpoint_count": 24000,
+    "policy": "allow supplied valid coordinates; flag unseen/out-of-hull locations for monitoring"
+  }
+}
